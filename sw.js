@@ -1,4 +1,4 @@
-const cacheName = 'cubies-mobile-' + '85394c53ac0fd88b'
+const cacheName = 'cubies-mobile-' + '050f7c9bfee41769'
 const assets = ["index.html","manifest.webmanifest","icon.svg","icon-180.png","icon-192.png","icon-512.png","mask-512.png"]
 self.addEventListener('install', (e) =>
   e.waitUntil(
